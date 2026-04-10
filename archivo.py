@@ -104,4 +104,4 @@ while True:
         print(" Opción inválida. Intente de nuevo.")
 
 
-    print ("5 champions")
+    print("hola")
